@@ -1,0 +1,22 @@
+# Build output
+build/
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+
+# Personal plan, signing key and password: never commit these
+private/
+*.jks
+*.keystore
+
+# Personal backups
+noor-backup-*.json
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

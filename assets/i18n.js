@@ -1,0 +1,40 @@
+const I18N = {
+  en: {
+    months: ['January','February','March','April','May','June','July','August','September','October','November','December'],
+    week: ['M','T','W','T','F','S','S'],
+    training:'Training', starts:'Training starts on January 1', over:'The year is over', rest:'Rest day',
+    did:'I trained today', undo:'✓ Done today (tap to undo)', sessions:n=>n+(n===1?' session':' sessions'),
+    myPlan:'My plan', back:'‹ Back', settings:'Settings', topic:'Topic of the month', monthNotes:'Month notes', write:'Write here...',
+    monthHint:(a,b)=>a+' of '+b+' sessions. Tap a day to open it.',
+    trained:'Trained on this day', notTrained:'Mark training', dayNote:'Note', links:'Links', addLink:'Add link', linkName:'https://...',
+    badLink:'Enter a web address', events:'Events', eventName:'Event name', time:'Time', remind:'Remind me', addEvent:'Add event',
+    needName:'Enter a name and a time', past:'That reminder time has already passed', remove:'Remove', confirmRemove:'Remove this item?',
+    before:{0:'At the time',10:'10 minutes before',60:'1 hour before',1440:'1 day before'},
+    theme:'Theme', themes:{system:'System',light:'Light',dark:'Dark'}, language:'Language', languages:{system:'System',pt:'Português',en:'English'},
+    appColor:'App color', markColor:'Calendar mark color', markStyle:'Training mark', styles:{fill:'Filled',underline:'Underline',outline:'Outline',circle:'Circle'},
+    linkColor:'Link color', underline:'Underline links', reminders:'Reminders', test:'Test reminder in 10 seconds', testTitle:'Reminders are working',
+    testSent:'Wait 10 seconds', backup:'Backup', save:'Save backup', restore:'Restore backup',
+    backupHint:'Restoring replaces everything in the app with the file contents.',
+    saved:'Backup saved', fileError:'Could not access the file', invalid:'This file is not a Noor backup', replace:'Replace current data with this backup?',
+    restored:'Backup restored', custom:'Custom color', hue:'Hue', saturation:'Saturation', lightness:'Lightness', useColor:'Use this color', badColor:'Invalid color code', yes:'Yes', no:'No', goals:'Goals', routine:'Morning routine', extra:'Ongoing'
+  },
+  pt: {
+    months: ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'],
+    week: ['S','T','Q','Q','S','S','D'],
+    training:'Treino', starts:'Treinos começam em 1º de janeiro', over:'O ano acabou', rest:'Hoje é descanso',
+    did:'Treinei hoje', undo:'✓ Treino de hoje feito (toque para desfazer)', sessions:n=>n+(n===1?' treino':' treinos'),
+    myPlan:'Meu plano', back:'‹ Voltar', settings:'Configurações', topic:'Tema do mês', monthNotes:'Notas do mês', write:'Escreva aqui...',
+    monthHint:(a,b)=>a+' de '+b+' treinos. Toque num dia para abrir.',
+    trained:'✓ Treinei neste dia', notTrained:'Marcar treino', dayNote:'Anotação', links:'Links', addLink:'Guardar link', linkName:'https://...',
+    badLink:'Digite um endereço da web', events:'Eventos', eventName:'Nome do evento', time:'Horário', remind:'Receber aviso', addEvent:'Adicionar evento',
+    needName:'Digite o nome e o horário', past:'O horário desse aviso já passou', remove:'Apagar', confirmRemove:'Apagar este item?',
+    before:{0:'Na hora',10:'10 minutos antes',60:'1 hora antes',1440:'1 dia antes'},
+    theme:'Tema', themes:{system:'Sistema',light:'Claro',dark:'Escuro'}, language:'Idioma', languages:{system:'Sistema',pt:'Português',en:'English'},
+    appColor:'Cor do app', markColor:'Cor das marcações', markStyle:'Marcação de treino', styles:{fill:'Preenchido',underline:'Sublinhado',outline:'Contorno',circle:'Círculo'},
+    linkColor:'Cor dos links', underline:'Sublinhar links', reminders:'Avisos', test:'Testar aviso em 10 segundos', testTitle:'Os avisos estão funcionando',
+    testSent:'Aguarde 10 segundos', backup:'Backup', save:'Salvar backup', restore:'Restaurar backup',
+    backupHint:'Restaurar troca tudo o que está no app pelo conteúdo do arquivo.',
+    saved:'Backup salvo', fileError:'Não foi possível acessar o arquivo', invalid:'Este arquivo não é um backup do Noor', replace:'Substituir os dados atuais pelo backup?',
+    restored:'Backup restaurado', custom:'Cor personalizada', hue:'Tom', saturation:'Intensidade', lightness:'Claridade', useColor:'Usar esta cor', badColor:'Código de cor inválido', yes:'Sim', no:'Não', goals:'Metas do ano', routine:'Rotina da manhã', extra:'Extra contínuo'
+  }
+};
